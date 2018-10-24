@@ -1,0 +1,1 @@
+You lost your memory, all you've got is a strange message from an unknown number, attached to the message there is a picture. Based on the photo you've got, retrieve your identity.
